@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fff5d7;
+  --foreground: #3d2b1f;
+
+  /* Custom Palette */
+  --color-bg-center: #fff9e6;
+  /* Lighter center for more contrast */
+  --color-bg-edge: #f5dba2;
+  /* Richer gold edge */
+  --color-text-primary: #3d2b1f;
+  --color-text-secondary: #8c6b5d;
+}
+
+body {
+  background: radial-gradient(circle at 50% 30%, var(--color-bg-center) 0%, var(--color-bg-edge) 100%);
+  background-attachment: fixed;
+  color: var(--color-text-primary);
+  font-family: var(--font-jakarta), sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Premium Noise Texture */
+.bg-noise {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.4;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.5'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-playfair), serif;
+}
